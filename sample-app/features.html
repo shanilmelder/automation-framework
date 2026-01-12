@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - Sample Test Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">TestApp</h1>
+            <ul class="nav-menu">
+                <li><a href="/home.html" data-testid="nav-home">Home</a></li>
+                <li><a href="/features.html" data-testid="nav-features">Features</a></li>
+                <li><a href="/login.html" data-testid="nav-login">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section id="features" class="section active">
+            <h2>Interactive Features</h2>
+
+            <div class="demo-area">
+                <h3>Form Elements</h3>
+                <form id="demo-form" class="demo-form">
+                    <div class="form-group">
+                        <label for="text-input">Text Input:</label>
+                        <input
+                            type="text"
+                            id="text-input"
+                            name="textInput"
+                            data-testid="text-input"
+                            placeholder="Enter some text"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email-input">Email:</label>
+                        <input
+                            type="email"
+                            id="email-input"
+                            name="email"
+                            data-testid="email-input"
+                            placeholder="your.email@example.com"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password-input">Password:</label>
+                        <input
+                            type="password"
+                            id="password-input"
+                            name="password"
+                            data-testid="password-input"
+                            placeholder="Enter password"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dropdown">Select Option:</label>
+                        <select id="dropdown" name="option" data-testid="dropdown">
+                            <option value="">Choose...</option>
+                            <option value="option1">Option 1</option>
+                            <option value="option2">Option 2</option>
+                            <option value="option3">Option 3</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input
+                                type="checkbox"
+                                id="checkbox-agree"
+                                name="agree"
+                                data-testid="checkbox-agree"
+                            >
+                            I agree to terms
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gender:</label>
+                        <label>
+                            <input type="radio" name="gender" value="male" data-testid="radio-male">
+                            Male
+                        </label>
+                        <label>
+                            <input type="radio" name="gender" value="female" data-testid="radio-female">
+                            Female
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="textarea">Comments:</label>
+                        <textarea
+                            id="textarea"
+                            name="comments"
+                            data-testid="textarea"
+                            rows="4"
+                            placeholder="Enter your comments..."
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" data-testid="submit-form-btn">
+                        Submit Form
+                    </button>
+                    <button type="reset" class="btn btn-secondary" data-testid="reset-form-btn">
+                        Reset
+                    </button>
+                </form>
+
+                <div id="form-result" class="result-message" style="display: none;">
+                    <h4>Form Submitted Successfully!</h4>
+                    <p id="result-text"></p>
+                </div>
+            </div>
+
+            <div class="demo-area">
+                <h3>Interactive Buttons</h3>
+                <div class="button-group">
+                    <button class="btn btn-success" onclick="showMessage('success')" data-testid="btn-success">
+                        Success Button
+                    </button>
+                    <button class="btn btn-warning" onclick="showMessage('warning')" data-testid="btn-warning">
+                        Warning Button
+                    </button>
+                    <button class="btn btn-danger" onclick="showMessage('error')" data-testid="btn-error">
+                        Error Button
+                    </button>
+                    <button class="btn btn-info" onclick="toggleVisibility()" data-testid="btn-toggle">
+                        Toggle Element
+                    </button>
+                </div>
+                <div id="message-box" class="message-box" style="display: none;"></div>
+                <div id="toggle-element" class="toggle-element" style="display: none;">
+                    This element can be toggled!
+                </div>
+            </div>
+
+            <div class="demo-area">
+                <h3>Dynamic Content</h3>
+                <button class="btn btn-primary" onclick="loadDynamicContent()" data-testid="load-content-btn">
+                    Load Dynamic Content
+                </button>
+                <div id="dynamic-content" class="dynamic-content"></div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 TestApp - Sample Application for Test Automation</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

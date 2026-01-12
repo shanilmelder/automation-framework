@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+ui/node_modules/
+
+# Build outputs
+dist/
+ui/dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test results
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Generated files
+tests/specs/*.spec.ts
+tests/steps/*.ts
+src/registry/registry.json
+
+# Temporary files
+*.tmp
+.cache/

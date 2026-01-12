@@ -1,0 +1,80 @@
+{
+  "currentApp": "my-app",
+  "apps": {
+    "default": {
+      "name": "default",
+      "baseUrl": "http://localhost:3000",
+      "selectorStrategy": "auto",
+      "pages": {},
+      "elements": {},
+      "discoveryEnabled": true,
+      "selfHealingEnabled": true
+    },
+    "my-app": {
+      "name": "my-app",
+      "baseUrl": "http://localhost:3000/login.html",
+      "selectorStrategy": "auto",
+      "pages": {},
+      "elements": {
+        "login submit btn": [
+          "[data-testid=\"login-submit-btn\"]",
+          "[data-testid=\"login-submit-btn\"]",
+          "button.btn.btn-primary"
+        ],
+        "nav home": [
+          "[data-testid=\"nav-home\"]",
+          "[data-testid=\"nav-home\"]"
+        ],
+        "nav features": [
+          "[data-testid=\"nav-features\"]",
+          "[data-testid=\"nav-features\"]"
+        ],
+        "nav login": [
+          "[data-testid=\"nav-login\"]",
+          "[data-testid=\"nav-login\"]"
+        ],
+        "register link": [
+          "[data-testid=\"register-link\"]",
+          "[data-testid=\"register-link\"]"
+        ],
+        "forgot password link": [
+          "[data-testid=\"forgot-password-link\"]",
+          "[data-testid=\"forgot-password-link\"]"
+        ],
+        "login username": [
+          "[data-testid=\"login-username\"]",
+          "#login-username",
+          "[data-testid=\"login-username\"]",
+          "[name=\"username\"]"
+        ],
+        "login password": [
+          "[data-testid=\"login-password\"]",
+          "#login-password",
+          "[data-testid=\"login-password\"]",
+          "[name=\"password\"]"
+        ],
+        "remember me": [
+          "[data-testid=\"remember-me\"]",
+          "#remember-me",
+          "[data-testid=\"remember-me\"]",
+          "[name=\"remember\"]"
+        ],
+        "login\n                \n                    \n      ": [
+          "#login",
+          "#login",
+          "section.section.active"
+        ],
+        "username:": [
+          "#login-form",
+          "#login-form",
+          "form.login-form"
+        ],
+        "username": [
+          "#login-form"
+        ]
+      },
+      "discoveryEnabled": true,
+      "selfHealingEnabled": true
+    }
+  }
+}

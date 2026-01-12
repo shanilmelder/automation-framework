@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sample Test Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">TestApp</h1>
+            <ul class="nav-menu">
+                <li><a href="/home.html" data-testid="nav-home">Home</a></li>
+                <li><a href="/features.html" data-testid="nav-features">Features</a></li>
+                <li><a href="/login.html" data-testid="nav-login">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section id="home" class="section active">
+            <h2>Welcome to TestApp</h2>
+            <p class="welcome-message" data-testid="welcome-message">
+                This is a sample application designed to test automation features including:
+                visual recording, self-healing selectors, element discovery, and test data generation.
+            </p>
+            <div class="feature-cards">
+                <div class="card" data-testid="feature-card-1">
+                    <h3>Visual Recording</h3>
+                    <p>Record your interactions automatically</p>
+                </div>
+                <div class="card" data-testid="feature-card-2">
+                    <h3>Self-Healing</h3>
+                    <p>Selectors that adapt to changes</p>
+                </div>
+                <div class="card" data-testid="feature-card-3">
+                    <h3>Auto-Discovery</h3>
+                    <p>Find elements automatically</p>
+                </div>
+            </div>
+            <a href="/features.html" class="btn btn-primary" data-testid="explore-btn">
+                Explore Features
+            </a>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 TestApp - Sample Application for Test Automation</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

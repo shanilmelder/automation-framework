@@ -1,0 +1,568 @@
+{
+  "http://localhost:3000/login.html": {
+    "url": "http://localhost:3000/login.html",
+    "title": "Login - Sample Test Application",
+    "elements": [
+      {
+        "id": "login-submit-btn",
+        "name": "login submit btn",
+        "selectors": {
+          "primary": "[data-testid=\"login-submit-btn\"]",
+          "alternatives": [
+            "[data-testid=\"login-submit-btn\"]",
+            "button.btn.btn-primary"
+          ]
+        },
+        "type": "button",
+        "properties": {
+          "text": "Login",
+          "type": "submit"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 517.204833984375,
+          "width": 436,
+          "height": 42.400001525878906
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "nav-home",
+        "name": "nav home",
+        "selectors": {
+          "primary": "[data-testid=\"nav-home\"]",
+          "alternatives": [
+            "[data-testid=\"nav-home\"]"
+          ]
+        },
+        "type": "link",
+        "properties": {
+          "text": "Home",
+          "href": "http://localhost:3000/home.html"
+        },
+        "location": {
+          "x": 990.6749877929688,
+          "y": 24,
+          "width": 44,
+          "height": 21.600000381469727
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "nav-features",
+        "name": "nav features",
+        "selectors": {
+          "primary": "[data-testid=\"nav-features\"]",
+          "alternatives": [
+            "[data-testid=\"nav-features\"]"
+          ]
+        },
+        "type": "link",
+        "properties": {
+          "text": "Features",
+          "href": "http://localhost:3000/features.html"
+        },
+        "location": {
+          "x": 1066.675048828125,
+          "y": 24,
+          "width": 61.1875,
+          "height": 21.600000381469727
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "nav-login",
+        "name": "nav login",
+        "selectors": {
+          "primary": "[data-testid=\"nav-login\"]",
+          "alternatives": [
+            "[data-testid=\"nav-login\"]"
+          ]
+        },
+        "type": "link",
+        "properties": {
+          "text": "Login",
+          "href": "http://localhost:3000/login.html"
+        },
+        "location": {
+          "x": 1159.862548828125,
+          "y": 24,
+          "width": 40.53750228881836,
+          "height": 21.600000381469727
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "register-link",
+        "name": "register link",
+        "selectors": {
+          "primary": "[data-testid=\"register-link\"]",
+          "alternatives": [
+            "[data-testid=\"register-link\"]"
+          ]
+        },
+        "type": "link",
+        "properties": {
+          "text": "Don't have an account? Register",
+          "href": "http://localhost:3000/login.html#"
+        },
+        "location": {
+          "x": 382.3999938964844,
+          "y": 605.750732421875,
+          "width": 226.6125030517578,
+          "height": 25.600000381469727
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "forgot-password-link",
+        "name": "forgot password link",
+        "selectors": {
+          "primary": "[data-testid=\"forgot-password-link\"]",
+          "alternatives": [
+            "[data-testid=\"forgot-password-link\"]"
+          ]
+        },
+        "type": "link",
+        "properties": {
+          "text": "Forgot Password?",
+          "href": "http://localhost:3000/login.html#"
+        },
+        "location": {
+          "x": 757.8125,
+          "y": 605.750732421875,
+          "width": 124.5875015258789,
+          "height": 25.600000381469727
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "login-username",
+        "name": "login username",
+        "selectors": {
+          "primary": "[data-testid=\"login-username\"]",
+          "alternatives": [
+            "#login-username",
+            "[data-testid=\"login-username\"]",
+            "[name=\"username\"]"
+          ]
+        },
+        "type": "input",
+        "properties": {
+          "text": "",
+          "placeholder": "Enter username",
+          "type": "text"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 292.24371337890625,
+          "width": 436,
+          "height": 45.60000228881836
+        },
+        "isInteractive": true,
+        "confidence": 1
+      },
+      {
+        "id": "login-password",
+        "name": "login password",
+        "selectors": {
+          "primary": "[data-testid=\"login-password\"]",
+          "alternatives": [
+            "#login-password",
+            "[data-testid=\"login-password\"]",
+            "[name=\"password\"]"
+          ]
+        },
+        "type": "input",
+        "properties": {
+          "text": "",
+          "placeholder": "Enter password",
+          "type": "password"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 395.4436950683594,
+          "width": 436,
+          "height": 45.60000228881836
+        },
+        "isInteractive": true,
+        "confidence": 1
+      },
+      {
+        "id": "remember-me",
+        "name": "remember me",
+        "selectors": {
+          "primary": "[data-testid=\"remember-me\"]",
+          "alternatives": [
+            "#remember-me",
+            "[data-testid=\"remember-me\"]",
+            "[name=\"remember\"]"
+          ]
+        },
+        "type": "checkbox",
+        "properties": {
+          "text": "",
+          "placeholder": "",
+          "type": "checkbox"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 470.4564514160156,
+          "width": 13,
+          "height": 13
+        },
+        "isInteractive": true,
+        "confidence": 1
+      },
+      {
+        "id": "register-link",
+        "name": "register link",
+        "selectors": {
+          "primary": "[data-testid=\"register-link\"]",
+          "alternatives": [
+            "[data-testid=\"register-link\"]"
+          ]
+        },
+        "type": "link",
+        "properties": {
+          "text": "Don't have an account? Register",
+          "href": "http://localhost:3000/login.html#"
+        },
+        "location": {
+          "x": 382.3999938964844,
+          "y": 603.3618774414062,
+          "width": 226.6125030517578,
+          "height": 25.600000381469727
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "forgot-password-link",
+        "name": "forgot password link",
+        "selectors": {
+          "primary": "[data-testid=\"forgot-password-link\"]",
+          "alternatives": [
+            "[data-testid=\"forgot-password-link\"]"
+          ]
+        },
+        "type": "link",
+        "properties": {
+          "text": "Forgot Password?",
+          "href": "http://localhost:3000/login.html#"
+        },
+        "location": {
+          "x": 757.8125,
+          "y": 602.3947143554688,
+          "width": 124.5875015258789,
+          "height": 25.600000381469727
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "login-submit-btn",
+        "name": "login submit btn",
+        "selectors": {
+          "primary": "[data-testid=\"login-submit-btn\"]",
+          "alternatives": [
+            "[data-testid=\"login-submit-btn\"]",
+            "button.btn.btn-primary"
+          ]
+        },
+        "type": "button",
+        "properties": {
+          "text": "Login",
+          "type": "submit"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 511.99468994140625,
+          "width": 436,
+          "height": 42.400001525878906
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "login",
+        "name": "login\n                \n                    \n      ",
+        "selectors": {
+          "primary": "#login",
+          "alternatives": [
+            "#login",
+            "section.section.active"
+          ]
+        },
+        "type": "other",
+        "properties": {
+          "text": "Login\n                \n                    \n                        Username:\n                      "
+        },
+        "location": {
+          "x": 64.4000015258789,
+          "y": 115.75504302978516,
+          "width": 1136,
+          "height": 543.2000122070312
+        },
+        "isInteractive": true,
+        "confidence": 0.75
+      },
+      {
+        "id": "login-form",
+        "name": "username:",
+        "selectors": {
+          "primary": "#login-form",
+          "alternatives": [
+            "#login-form",
+            "form.login-form"
+          ]
+        },
+        "type": "other",
+        "properties": {
+          "text": "Username:\n                        \n                    \n\n                    \n                      "
+        },
+        "location": {
+          "x": 382.3999938964844,
+          "y": 221.86550903320312,
+          "width": 500,
+          "height": 362.3999938964844
+        },
+        "isInteractive": true,
+        "confidence": 0.75
+      },
+      {
+        "id": "login-username",
+        "name": "login username",
+        "selectors": {
+          "primary": "[data-testid=\"login-username\"]",
+          "alternatives": [
+            "#login-username",
+            "[data-testid=\"login-username\"]",
+            "[name=\"username\"]"
+          ]
+        },
+        "type": "input",
+        "properties": {
+          "text": "",
+          "placeholder": "Enter username",
+          "type": "text"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 287.46551513671875,
+          "width": 436,
+          "height": 45.60000228881836
+        },
+        "isInteractive": true,
+        "confidence": 1
+      },
+      {
+        "id": "login-password",
+        "name": "login password",
+        "selectors": {
+          "primary": "[data-testid=\"login-password\"]",
+          "alternatives": [
+            "#login-password",
+            "[data-testid=\"login-password\"]",
+            "[name=\"password\"]"
+          ]
+        },
+        "type": "input",
+        "properties": {
+          "text": "",
+          "placeholder": "Enter password",
+          "type": "password"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 390.6654968261719,
+          "width": 436,
+          "height": 45.60002517700195
+        },
+        "isInteractive": true,
+        "confidence": 1
+      },
+      {
+        "id": "remember-me",
+        "name": "remember me",
+        "selectors": {
+          "primary": "[data-testid=\"remember-me\"]",
+          "alternatives": [
+            "#remember-me",
+            "[data-testid=\"remember-me\"]",
+            "[name=\"remember\"]"
+          ]
+        },
+        "type": "checkbox",
+        "properties": {
+          "text": "",
+          "placeholder": "",
+          "type": "checkbox"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 465.3384704589844,
+          "width": 13,
+          "height": 13
+        },
+        "isInteractive": true,
+        "confidence": 1
+      },
+      {
+        "id": "login-username",
+        "name": "login username",
+        "selectors": {
+          "primary": "[data-testid=\"login-username\"]",
+          "alternatives": [
+            "#login-username",
+            "[data-testid=\"login-username\"]",
+            "[name=\"username\"]"
+          ]
+        },
+        "type": "input",
+        "properties": {
+          "text": "",
+          "placeholder": "Enter username",
+          "type": "text"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 282.9216003417969,
+          "width": 436,
+          "height": 45.5999755859375
+        },
+        "isInteractive": true,
+        "confidence": 1
+      },
+      {
+        "id": "login-password",
+        "name": "login password",
+        "selectors": {
+          "primary": "[data-testid=\"login-password\"]",
+          "alternatives": [
+            "#login-password",
+            "[data-testid=\"login-password\"]",
+            "[name=\"password\"]"
+          ]
+        },
+        "type": "input",
+        "properties": {
+          "text": "",
+          "placeholder": "Enter password",
+          "type": "password"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 386.1215515136719,
+          "width": 436,
+          "height": 45.60002517700195
+        },
+        "isInteractive": true,
+        "confidence": 1
+      },
+      {
+        "id": "remember-me",
+        "name": "remember me",
+        "selectors": {
+          "primary": "[data-testid=\"remember-me\"]",
+          "alternatives": [
+            "#remember-me",
+            "[data-testid=\"remember-me\"]",
+            "[name=\"remember\"]"
+          ]
+        },
+        "type": "checkbox",
+        "properties": {
+          "text": "",
+          "placeholder": "",
+          "type": "checkbox"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 461.9216003417969,
+          "width": 13,
+          "height": 13
+        },
+        "isInteractive": true,
+        "confidence": 1
+      },
+      {
+        "id": "login-submit-btn",
+        "name": "login submit btn",
+        "selectors": {
+          "primary": "[data-testid=\"login-submit-btn\"]",
+          "alternatives": [
+            "[data-testid=\"login-submit-btn\"]",
+            "button.btn.btn-primary"
+          ]
+        },
+        "type": "button",
+        "properties": {
+          "text": "Login",
+          "type": "submit"
+        },
+        "location": {
+          "x": 414.3999938964844,
+          "y": 504.2325744628906,
+          "width": 436,
+          "height": 42.400001525878906
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "register-link",
+        "name": "register link",
+        "selectors": {
+          "primary": "[data-testid=\"register-link\"]",
+          "alternatives": [
+            "[data-testid=\"register-link\"]"
+          ]
+        },
+        "type": "link",
+        "properties": {
+          "text": "Don't have an account? Register",
+          "href": "http://localhost:3000/login.html#"
+        },
+        "location": {
+          "x": 382.3999938964844,
+          "y": 593.5977783203125,
+          "width": 226.6125030517578,
+          "height": 25.600000381469727
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      },
+      {
+        "id": "forgot-password-link",
+        "name": "forgot password link",
+        "selectors": {
+          "primary": "[data-testid=\"forgot-password-link\"]",
+          "alternatives": [
+            "[data-testid=\"forgot-password-link\"]"
+          ]
+        },
+        "type": "link",
+        "properties": {
+          "text": "Forgot Password?",
+          "href": "http://localhost:3000/login.html#"
+        },
+        "location": {
+          "x": 757.8125,
+          "y": 593.5977783203125,
+          "width": 124.5875015258789,
+          "height": 25.600000381469727
+        },
+        "isInteractive": true,
+        "confidence": 0.8500000000000001
+      }
+    ],
+    "discoveredAt": 1767935376773
+  }
+}

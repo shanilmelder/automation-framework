@@ -1,0 +1,65 @@
+{
+  "name": "playwright-natural-test-generator",
+  "version": "1.0.0",
+  "description": "Generate Playwright tests from plain English - Application-agnostic test automation with auto-discovery and self-healing selectors",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "bin": {
+    "playwright-discover": "./bin/discover.js",
+    "playwright-generate": "./bin/generate.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "dev:sample": "node sample-app/server.js",
+    "discover": "ts-node discover-app.ts",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": [
+    "playwright",
+    "test-automation",
+    "testing",
+    "test-generator",
+    "gherkin",
+    "bdd",
+    "natural-language",
+    "plain-english",
+    "auto-discovery",
+    "self-healing",
+    "e2e-testing",
+    "ui-testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/playwright-natural-test-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/playwright-natural-test-generator/issues"
+  },
+  "homepage": "https://github.com/yourusername/playwright-natural-test-generator#readme",
+  "files": [
+    "dist",
+    "bin",
+    "sample-app",
+    "README.md",
+    "LICENSE",
+    "APPLICATION_SUMMARY.md",
+    "HOW_TO_USE.md"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "peerDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.0",
+    "@types/node": "^20.17.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}

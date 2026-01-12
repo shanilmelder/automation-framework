@@ -1,0 +1,133 @@
+{
+  "sessionId": "sample-app-test",
+  "startTime": 1767769800390,
+  "steps": [
+    {
+      "type": "navigate",
+      "url": "http://localhost:3000/",
+      "timestamp": 1767769800431
+    },
+    {
+      "type": "click",
+      "selector": "[data-testid=\"nav-login\"]",
+      "timestamp": 1767769801451
+    },
+    {
+      "type": "navigate",
+      "url": "http://localhost:3000/#",
+      "timestamp": 1767769802279
+    },
+    {
+      "type": "click",
+      "selector": "[data-testid=\"register-link\"]",
+      "timestamp": 1767769802468
+    },
+    {
+      "type": "fill",
+      "selector": "#reg-firstname",
+      "value": "David",
+      "timestamp": 1767769803479
+    },
+    {
+      "type": "fill",
+      "selector": "#reg-lastname",
+      "value": "Hernandez",
+      "timestamp": 1767769803479
+    },
+    {
+      "type": "fill",
+      "selector": "#reg-email",
+      "value": "mary.wilson847@sample.org",
+      "timestamp": 1767769803479
+    },
+    {
+      "type": "fill",
+      "selector": "#reg-username",
+      "value": "lindamartinez964",
+      "timestamp": 1767769803479
+    },
+    {
+      "type": "fill",
+      "selector": "#reg-password",
+      "value": "]A%9$jQj^KTt",
+      "timestamp": 1767769803479
+    },
+    {
+      "type": "fill",
+      "selector": "#reg-confirm-password",
+      "value": "]A%9$jQj^KTt",
+      "timestamp": 1767769803479
+    },
+    {
+      "type": "click",
+      "selector": "#reg-terms",
+      "timestamp": 1767769803479
+    },
+    {
+      "type": "fill",
+      "selector": "#reg-terms",
+      "value": "on",
+      "timestamp": 1767769803479
+    },
+    {
+      "type": "click",
+      "selector": "button.btn.btn-primary.btn-block",
+      "timestamp": 1767769803992
+    },
+    {
+      "type": "fill",
+      "selector": "#login-username",
+      "value": "lindamartinez964",
+      "timestamp": 1767769806020
+    },
+    {
+      "type": "fill",
+      "selector": "#login-password",
+      "value": "]A%9$jQj^KTt",
+      "timestamp": 1767769806020
+    },
+    {
+      "type": "click",
+      "selector": "button.btn.btn-primary.btn-block",
+      "timestamp": 1767769806020
+    },
+    {
+      "type": "click",
+      "selector": "[data-testid=\"nav-features\"]",
+      "timestamp": 1767769808047
+    },
+    {
+      "type": "fill",
+      "selector": "#text-input",
+      "value": "Test automation is awesome!",
+      "timestamp": 1767769809068
+    },
+    {
+      "type": "fill",
+      "selector": "#email-input",
+      "value": "mary.wilson847@sample.org",
+      "timestamp": 1767769809068
+    },
+    {
+      "type": "click",
+      "selector": "button.btn.btn-success",
+      "timestamp": 1767769809069
+    },
+    {
+      "type": "click",
+      "selector": "button.btn.btn-info",
+      "timestamp": 1767769810086
+    },
+    {
+      "type": "click",
+      "selector": "button.btn.btn-info",
+      "timestamp": 1767769811098
+    },
+    {
+      "type": "click",
+      "selector": "button.btn.btn-primary",
+      "timestamp": 1767769811099
+    }
+  ],
+  "screenshots": []
+}

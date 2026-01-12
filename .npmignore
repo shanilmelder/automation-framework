@@ -1,0 +1,47 @@
+# Source files (only ship compiled dist/)
+src/**/*.ts
+!src/**/*.d.ts
+*.ts
+!*.d.ts
+
+# Test files
+tests/
+test-scenario.ts
+discover-app.ts
+
+# Development files
+.vscode/
+.claude/
+node_modules/
+tsconfig.json
+playwright.config.ts
+
+# Documentation that's not needed
+*.md
+!README.md
+!APPLICATION_SUMMARY.md
+!HOW_TO_USE.md
+
+# Git files
+.git/
+.gitignore
+.gitattributes
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build artifacts (keep dist/)
+# Nothing to ignore here, we want dist/
+
+# Config files (keep config/ as example)
+# config/
+
+# Keep these:
+# - dist/
+# - bin/
+# - sample-app/
+# - README.md
+# - LICENSE
+# - APPLICATION_SUMMARY.md
+# - HOW_TO_USE.md
