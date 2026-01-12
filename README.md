@@ -291,27 +291,7 @@ my-test-project/
    - Common pattern matching
    - Live page scanning
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-MIT License - see [LICENSE](LICENSE) file for details
-
 ## 📚 Documentation
 
-- [Application Summary](APPLICATION_SUMMARY.md) - Detailed architecture and features
-- [How To Use](HOW_TO_USE.md) - Complete user guide
-
-## 🐛 Issues
-
-Found a bug? [Create an issue](https://github.com/yourusername/playwright-natural-test-generator/issues)
-
-## ⭐ Show Your Support
-
-Give a ⭐️ if this project helped you!
-
----
-
-**Built with ❤️ for modern QA teams**
+- [Application Summary](docs/APPLICATION_SUMMARY.md) - Detailed architecture and features
+- [How To Use](docs/HOW_TO_USE.md) - Complete user guide

@@ -38,3 +38,4 @@ src/registry/registry.json
 # Temporary files
 *.tmp
 .cache/
+/.claude
